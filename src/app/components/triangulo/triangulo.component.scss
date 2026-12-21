@@ -1,0 +1,22 @@
+
+// Ajustamos el tamaño de la imagen.
+ion-img {
+  max-width: 250px;
+  margin: 0 auto;
+}
+
+// Centramos el título de la tarjeta.
+ion-card-title {
+  text-align: center;
+}
+
+// Agregamos espacio alrededor del botón.
+ion-button {
+  margin: 15px;
+}
+
+// Centramos el resultado del cálculo.
+ion-text p {
+  text-align: center;
+  font-weight: bold;
+}
